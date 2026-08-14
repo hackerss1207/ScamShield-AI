@@ -1,0 +1,59 @@
+.demo-dashboard {
+    width: 90%;
+    max-width: 1200px;
+    margin: 100px auto;
+}
+
+.demo-dashboard h2 {
+    text-align: center;
+    color: white;
+    font-size: 42px;
+}
+
+.demo-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    margin: 20px 0 50px;
+}
+
+.dashboard-preview {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+}
+
+.preview-card {
+    background: var(--surface);
+    border-radius: 18px;
+    padding: 30px;
+    border: 1px solid rgba(255,255,255,.08);
+    box-shadow: var(--shadow);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.preview-card h3 {
+    color: white;
+    margin-bottom: 20px;
+}
+
+.preview-card p,
+.preview-card li {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.risk-value {
+    font-size: 64px;
+    color: #ef4444;
+    font-weight: bold;
+}
+
+.danger {
+    display: inline-block;
+    margin-top: 15px;
+    color: #ef4444;
+    font-weight: 600;
+}

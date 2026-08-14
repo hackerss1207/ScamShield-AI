@@ -1,0 +1,42 @@
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:320px 1fr;
+    gap:25px;
+    margin-top:30px;
+}
+
+.card{
+    background:var(--surface);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:var(--shadow);
+}
+
+.card h3{
+
+    color:white;
+
+    margin-bottom:20px;
+}
+
+.card p{
+
+    color:var(--text-muted);
+
+    line-height:1.8;
+}
+
+@media(max-width:900px){
+
+.dashboard-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}

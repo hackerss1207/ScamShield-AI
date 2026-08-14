@@ -1,0 +1,12 @@
+
+  body {
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  font-family: Segoe UI, sans-serif;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

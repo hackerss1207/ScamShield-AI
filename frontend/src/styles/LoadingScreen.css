@@ -1,0 +1,34 @@
+.loading-screen {
+    text-align: center;
+    padding: 50px;
+    background: var(--surface);
+    border-radius: var(--radius);
+    margin-top: 30px;
+    box-shadow: var(--shadow);
+}
+
+.spinner {
+    width: 70px;
+    height: 70px;
+    border: 6px solid rgba(255,255,255,0.15);
+    border-top: 6px solid var(--primary);
+    border-radius: 50%;
+    margin: auto;
+    animation: spin 1s linear infinite;
+}
+
+.loading-screen h2 {
+    margin-top: 25px;
+    color: white;
+}
+
+.loading-screen p {
+    margin-top: 12px;
+    color: var(--text-muted);
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}

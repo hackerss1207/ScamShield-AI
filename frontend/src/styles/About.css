@@ -1,0 +1,74 @@
+.about-page{
+
+    width:90%;
+    max-width:1100px;
+
+    margin:60px auto;
+
+}
+
+.about-page h1{
+
+    text-align:center;
+
+    color:white;
+
+    font-size:48px;
+
+}
+
+.about-subtitle{
+
+    text-align:center;
+
+    color:var(--text-muted);
+
+    margin-top:15px;
+
+    margin-bottom:50px;
+
+    font-size:20px;
+
+}
+
+.about-card{
+
+    background:var(--surface);
+
+    padding:30px;
+
+    border-radius:18px;
+
+    margin-bottom:30px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:var(--shadow);
+
+}
+
+.about-card h2{
+
+    color:white;
+
+    margin-bottom:20px;
+
+}
+
+.about-card p{
+
+    color:var(--text-muted);
+
+    line-height:1.8;
+
+}
+
+.about-card ul{
+
+    color:var(--text-muted);
+
+    padding-left:20px;
+
+    line-height:2;
+
+}
